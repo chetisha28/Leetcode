@@ -20,6 +20,7 @@
 | [0877-stone-game](https://github.com/chetisha28/Leetcode/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/chetisha28/Leetcode/tree/master/0912-sort-an-array) |
 | [0946-validate-stack-sequences](https://github.com/chetisha28/Leetcode/tree/master/0946-validate-stack-sequences) |
+| [1094-car-pooling](https://github.com/chetisha28/Leetcode/tree/master/1094-car-pooling) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chetisha28/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/chetisha28/Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2073-time-needed-to-buy-tickets](https://github.com/chetisha28/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
@@ -53,6 +54,7 @@
 | [0164-maximum-gap](https://github.com/chetisha28/Leetcode/tree/master/0164-maximum-gap) |
 | [0274-h-index](https://github.com/chetisha28/Leetcode/tree/master/0274-h-index) |
 | [0912-sort-an-array](https://github.com/chetisha28/Leetcode/tree/master/0912-sort-an-array) |
+| [1094-car-pooling](https://github.com/chetisha28/Leetcode/tree/master/1094-car-pooling) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chetisha28/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/chetisha28/Leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Database
@@ -141,6 +143,7 @@
 | ------- |
 | [0067-add-binary](https://github.com/chetisha28/Leetcode/tree/master/0067-add-binary) |
 | [0946-validate-stack-sequences](https://github.com/chetisha28/Leetcode/tree/master/0946-validate-stack-sequences) |
+| [1094-car-pooling](https://github.com/chetisha28/Leetcode/tree/master/1094-car-pooling) |
 | [2073-time-needed-to-buy-tickets](https://github.com/chetisha28/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/chetisha28/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/chetisha28/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -201,6 +204,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/chetisha28/Leetcode/tree/master/1094-car-pooling) |
 | [2256-minimum-average-difference](https://github.com/chetisha28/Leetcode/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/chetisha28/Leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/chetisha28/Leetcode/tree/master/3904-smallest-stable-index-ii) |
@@ -242,6 +246,7 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/chetisha28/Leetcode/tree/master/0912-sort-an-array) |
+| [1094-car-pooling](https://github.com/chetisha28/Leetcode/tree/master/1094-car-pooling) |
 ## Merge Sort
 |  |
 | ------- |
