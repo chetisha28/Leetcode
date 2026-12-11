@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/chetisha28/Leetcode/tree/master/0011-container-with-most-water) |
+| [0036-valid-sudoku](https://github.com/chetisha28/Leetcode/tree/master/0036-valid-sudoku) |
 | [0075-sort-colors](https://github.com/chetisha28/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/chetisha28/Leetcode/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/chetisha28/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -105,6 +106,7 @@
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/chetisha28/Leetcode/tree/master/0012-integer-to-roman) |
+| [0036-valid-sudoku](https://github.com/chetisha28/Leetcode/tree/master/0036-valid-sudoku) |
 | [0202-happy-number](https://github.com/chetisha28/Leetcode/tree/master/0202-happy-number) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/chetisha28/Leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/chetisha28/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -308,4 +310,8 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/chetisha28/Leetcode/tree/master/0098-validate-binary-search-tree) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/chetisha28/Leetcode/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
