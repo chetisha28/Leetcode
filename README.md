@@ -13,6 +13,7 @@
 | [0090-subsets-ii](https://github.com/chetisha28/Leetcode/tree/master/0090-subsets-ii) |
 | [0164-maximum-gap](https://github.com/chetisha28/Leetcode/tree/master/0164-maximum-gap) |
 | [0189-rotate-array](https://github.com/chetisha28/Leetcode/tree/master/0189-rotate-array) |
+| [0238-product-of-array-except-self](https://github.com/chetisha28/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0274-h-index](https://github.com/chetisha28/Leetcode/tree/master/0274-h-index) |
 | [0283-move-zeroes](https://github.com/chetisha28/Leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/chetisha28/Leetcode/tree/master/0287-find-the-duplicate-number) |
@@ -216,6 +217,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/chetisha28/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [1094-car-pooling](https://github.com/chetisha28/Leetcode/tree/master/1094-car-pooling) |
 | [2256-minimum-average-difference](https://github.com/chetisha28/Leetcode/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/chetisha28/Leetcode/tree/master/3903-smallest-stable-index-i) |
