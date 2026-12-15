@@ -27,6 +27,7 @@
 | [1094-car-pooling](https://github.com/chetisha28/Leetcode/tree/master/1094-car-pooling) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chetisha28/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/chetisha28/Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1992-find-all-groups-of-farmland](https://github.com/chetisha28/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2073-time-needed-to-buy-tickets](https://github.com/chetisha28/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2256-minimum-average-difference](https://github.com/chetisha28/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/chetisha28/Leetcode/tree/master/2348-number-of-zero-filled-subarrays) |
@@ -299,6 +300,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/chetisha28/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0513-find-bottom-left-tree-value](https://github.com/chetisha28/Leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0662-maximum-width-of-binary-tree](https://github.com/chetisha28/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/chetisha28/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -324,6 +326,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/chetisha28/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0513-find-bottom-left-tree-value](https://github.com/chetisha28/Leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0662-maximum-width-of-binary-tree](https://github.com/chetisha28/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/chetisha28/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -332,4 +335,5 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/chetisha28/Leetcode/tree/master/0036-valid-sudoku) |
+| [1992-find-all-groups-of-farmland](https://github.com/chetisha28/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
