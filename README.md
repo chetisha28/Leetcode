@@ -86,6 +86,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/chetisha28/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/chetisha28/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/chetisha28/Leetcode/tree/master/0202-happy-number) |
+| [0223-rectangle-area](https://github.com/chetisha28/Leetcode/tree/master/0223-rectangle-area) |
 | [0400-nth-digit](https://github.com/chetisha28/Leetcode/tree/master/0400-nth-digit) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/chetisha28/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0877-stone-game](https://github.com/chetisha28/Leetcode/tree/master/0877-stone-game) |
@@ -347,4 +348,8 @@
 | ------- |
 | [0036-valid-sudoku](https://github.com/chetisha28/Leetcode/tree/master/0036-valid-sudoku) |
 | [1992-find-all-groups-of-farmland](https://github.com/chetisha28/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
+## Geometry
+|  |
+| ------- |
+| [0223-rectangle-area](https://github.com/chetisha28/Leetcode/tree/master/0223-rectangle-area) |
 <!---LeetCode Topics End-->
