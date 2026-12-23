@@ -87,6 +87,7 @@
 | [0002-add-two-numbers](https://github.com/chetisha28/Leetcode/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/chetisha28/Leetcode/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/chetisha28/Leetcode/tree/master/0029-divide-two-integers) |
+| [0043-multiply-strings](https://github.com/chetisha28/Leetcode/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/chetisha28/Leetcode/tree/master/0067-add-binary) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/chetisha28/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/chetisha28/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
@@ -156,6 +157,7 @@
 | ------- |
 | [0012-integer-to-roman](https://github.com/chetisha28/Leetcode/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/chetisha28/Leetcode/tree/master/0020-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/chetisha28/Leetcode/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/chetisha28/Leetcode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/chetisha28/Leetcode/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/chetisha28/Leetcode/tree/master/0071-simplify-path) |
@@ -184,6 +186,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/chetisha28/Leetcode/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/chetisha28/Leetcode/tree/master/0067-add-binary) |
 | [0946-validate-stack-sequences](https://github.com/chetisha28/Leetcode/tree/master/0946-validate-stack-sequences) |
 | [1094-car-pooling](https://github.com/chetisha28/Leetcode/tree/master/1094-car-pooling) |
