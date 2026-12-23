@@ -21,6 +21,7 @@
 | [0274-h-index](https://github.com/chetisha28/Leetcode/tree/master/0274-h-index) |
 | [0283-move-zeroes](https://github.com/chetisha28/Leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/chetisha28/Leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0313-super-ugly-number](https://github.com/chetisha28/Leetcode/tree/master/0313-super-ugly-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/chetisha28/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0456-132-pattern](https://github.com/chetisha28/Leetcode/tree/master/0456-132-pattern) |
 | [0560-subarray-sum-equals-k](https://github.com/chetisha28/Leetcode/tree/master/0560-subarray-sum-equals-k) |
@@ -93,6 +94,7 @@
 | [0202-happy-number](https://github.com/chetisha28/Leetcode/tree/master/0202-happy-number) |
 | [0223-rectangle-area](https://github.com/chetisha28/Leetcode/tree/master/0223-rectangle-area) |
 | [0227-basic-calculator-ii](https://github.com/chetisha28/Leetcode/tree/master/0227-basic-calculator-ii) |
+| [0313-super-ugly-number](https://github.com/chetisha28/Leetcode/tree/master/0313-super-ugly-number) |
 | [0400-nth-digit](https://github.com/chetisha28/Leetcode/tree/master/0400-nth-digit) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/chetisha28/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0877-stone-game](https://github.com/chetisha28/Leetcode/tree/master/0877-stone-game) |
@@ -111,6 +113,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0313-super-ugly-number](https://github.com/chetisha28/Leetcode/tree/master/0313-super-ugly-number) |
 | [0877-stone-game](https://github.com/chetisha28/Leetcode/tree/master/0877-stone-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/chetisha28/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/chetisha28/Leetcode/tree/master/2750-ways-to-split-array-into-good-subarrays) |
