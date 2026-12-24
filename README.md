@@ -96,6 +96,7 @@
 | [0223-rectangle-area](https://github.com/chetisha28/Leetcode/tree/master/0223-rectangle-area) |
 | [0227-basic-calculator-ii](https://github.com/chetisha28/Leetcode/tree/master/0227-basic-calculator-ii) |
 | [0313-super-ugly-number](https://github.com/chetisha28/Leetcode/tree/master/0313-super-ugly-number) |
+| [0319-bulb-switcher](https://github.com/chetisha28/Leetcode/tree/master/0319-bulb-switcher) |
 | [0400-nth-digit](https://github.com/chetisha28/Leetcode/tree/master/0400-nth-digit) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/chetisha28/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0877-stone-game](https://github.com/chetisha28/Leetcode/tree/master/0877-stone-game) |
@@ -373,4 +374,8 @@
 |  |
 | ------- |
 | [0223-rectangle-area](https://github.com/chetisha28/Leetcode/tree/master/0223-rectangle-area) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/chetisha28/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
