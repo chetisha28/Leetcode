@@ -99,6 +99,7 @@
 | [0319-bulb-switcher](https://github.com/chetisha28/Leetcode/tree/master/0319-bulb-switcher) |
 | [0400-nth-digit](https://github.com/chetisha28/Leetcode/tree/master/0400-nth-digit) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/chetisha28/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/chetisha28/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/chetisha28/Leetcode/tree/master/0877-stone-game) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/chetisha28/Leetcode/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2409-count-days-spent-together](https://github.com/chetisha28/Leetcode/tree/master/2409-count-days-spent-together) |
@@ -188,6 +189,7 @@
 | [0078-subsets](https://github.com/chetisha28/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/chetisha28/Leetcode/tree/master/0090-subsets-ii) |
 | [0287-find-the-duplicate-number](https://github.com/chetisha28/Leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/chetisha28/Leetcode/tree/master/0672-bulb-switcher-ii) |
 ## Simulation
 |  |
 | ------- |
@@ -342,6 +344,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/chetisha28/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0513-find-bottom-left-tree-value](https://github.com/chetisha28/Leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0662-maximum-width-of-binary-tree](https://github.com/chetisha28/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/chetisha28/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/chetisha28/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
@@ -368,6 +371,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/chetisha28/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0513-find-bottom-left-tree-value](https://github.com/chetisha28/Leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0662-maximum-width-of-binary-tree](https://github.com/chetisha28/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/chetisha28/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/chetisha28/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Search Tree
 |  |
