@@ -46,6 +46,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/chetisha28/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chetisha28/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/chetisha28/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/chetisha28/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/chetisha28/Leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/chetisha28/Leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/chetisha28/Leetcode/tree/master/3904-smallest-stable-index-ii) |
@@ -78,6 +79,7 @@
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/chetisha28/Leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chetisha28/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chetisha28/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/chetisha28/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Database
 |  |
 | ------- |
@@ -153,6 +155,7 @@
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/chetisha28/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chetisha28/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/chetisha28/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/chetisha28/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -202,6 +205,7 @@
 | [2073-time-needed-to-buy-tickets](https://github.com/chetisha28/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/chetisha28/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/chetisha28/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/chetisha28/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
