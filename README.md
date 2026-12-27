@@ -123,6 +123,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0091-decode-ways](https://github.com/chetisha28/Leetcode/tree/master/0091-decode-ways) |
 | [0313-super-ugly-number](https://github.com/chetisha28/Leetcode/tree/master/0313-super-ugly-number) |
 | [0877-stone-game](https://github.com/chetisha28/Leetcode/tree/master/0877-stone-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/chetisha28/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -173,6 +174,7 @@
 | [0049-group-anagrams](https://github.com/chetisha28/Leetcode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/chetisha28/Leetcode/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/chetisha28/Leetcode/tree/master/0071-simplify-path) |
+| [0091-decode-ways](https://github.com/chetisha28/Leetcode/tree/master/0091-decode-ways) |
 | [0227-basic-calculator-ii](https://github.com/chetisha28/Leetcode/tree/master/0227-basic-calculator-ii) |
 | [0316-remove-duplicate-letters](https://github.com/chetisha28/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0345-reverse-vowels-of-a-string](https://github.com/chetisha28/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
