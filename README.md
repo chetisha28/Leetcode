@@ -16,6 +16,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/chetisha28/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0090-subsets-ii](https://github.com/chetisha28/Leetcode/tree/master/0090-subsets-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/chetisha28/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0152-maximum-product-subarray](https://github.com/chetisha28/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/chetisha28/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0164-maximum-gap](https://github.com/chetisha28/Leetcode/tree/master/0164-maximum-gap) |
 | [0189-rotate-array](https://github.com/chetisha28/Leetcode/tree/master/0189-rotate-array) |
@@ -124,6 +125,7 @@
 |  |
 | ------- |
 | [0091-decode-ways](https://github.com/chetisha28/Leetcode/tree/master/0091-decode-ways) |
+| [0152-maximum-product-subarray](https://github.com/chetisha28/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0313-super-ugly-number](https://github.com/chetisha28/Leetcode/tree/master/0313-super-ugly-number) |
 | [0877-stone-game](https://github.com/chetisha28/Leetcode/tree/master/0877-stone-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/chetisha28/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
